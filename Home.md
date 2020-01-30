@@ -2,8 +2,7 @@
 At first, I have installed Oracle Virtual Box and Cloudera-quickstart Vm. 
 
 1. Use the given dataset
-
-I have downloaded give 2 datasets into my VM.
+  I have downloaded give 2 datasets into my VM.
 1. Load it in hadoop hdfs
 ![](https://github.com/paul-gmz/ICP1/blob/master/Documentation/1.PNG)
 I have loaded word_list.txt dataset into HDFS.
